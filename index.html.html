@@ -1,0 +1,2760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Savad Sarvardeen — Accountant, LL.B. Student &amp; Entrepreneur</title>
+  <meta name="description" content="Personal portfolio of Savad Sarvardeen — Accountant, LL.B. student, and Founder of Pazheri Jewels." />
+
+  <!-- Custom Gold SS SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23121110'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='%23D4AF6A' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='700' letter-spacing='2' fill='%23D4AF6A'%3ESS%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph & Social Preview Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://savadsarvardeen.github.io/" />
+  <meta property="og:title" content="Savad Sarvardeen — Accountant, LL.B. Student &amp; Entrepreneur" />
+  <meta property="og:description" content="Bridging commerce, accounting rigor, legal studies, and retail entrepreneurship as the founder of Pazheri Jewels." />
+  <meta property="og:image" content="https://savadsarvardeen.github.io/profile.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Savad Sarvardeen — Accountant, LL.B. Student &amp; Entrepreneur" />
+  <meta name="twitter:description" content="Accountant, LL.B. student, and Founder of Pazheri Jewels." />
+  <meta name="twitter:image" content="https://savadsarvardeen.github.io/profile.png" />
+  <meta name="theme-color" content="#FAF8F4" />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. WARM IVORY & ANTIQUE GOLD DESIGN TOKENS (LIGHT & DARK MODE)
+       ========================================================================== */
+    :root {
+      --bg-primary: #FAF8F4;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F2EDE4;
+      --bg-glass: rgba(250, 248, 244, 0.78);
+      --text-primary: #1C1B19;
+      --text-secondary: #524E47;
+      --text-muted: #7C756B;
+      --accent-gold: #A88442;
+      --accent-gold-hover: #8C6C32;
+      --accent-gold-soft: rgba(168, 132, 66, 0.12);
+      --border-taupe: #E4DDD2;
+      --border-strong: #D2C7B6;
+      --shadow-soft: 0 12px 32px -16px rgba(28, 27, 25, 0.08);
+      --shadow-elevated: 0 22px 48px -20px rgba(28, 27, 25, 0.14);
+      --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-liquid: cubic-bezier(0.34, 1.42, 0.64, 1);
+      --header-h: 68px;
+      --grain-opacity: 0.032;
+
+      /* Liquid Glass Bottom Dock & Drawers (Light Mode — Crystal Water Glass) */
+      --liquid-bg: linear-gradient(180deg, rgba(255, 253, 249, 0.56) 0%, rgba(244, 239, 230, 0.38) 100%);
+      --liquid-sheet-bg: linear-gradient(165deg, rgba(255, 254, 251, 0.90) 0%, rgba(246, 241, 233, 0.84) 100%);
+      --liquid-border: rgba(255, 255, 255, 0.72);
+      --liquid-outer-ring: rgba(28, 27, 25, 0.10);
+      --liquid-inset-top: rgba(255, 255, 255, 0.92);
+      --liquid-inset-bottom: rgba(168, 132, 66, 0.16);
+      --liquid-shadow: 0 16px 38px -10px rgba(28, 27, 25, 0.18), 0 4px 12px -2px rgba(28, 27, 25, 0.08);
+      --liquid-pill-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.86) 0%, rgba(255, 252, 245, 0.58) 100%);
+      --liquid-pill-border: rgba(255, 255, 255, 0.94);
+      --liquid-pill-shadow: inset 0 1.5px 1.5px rgba(255, 255, 255, 0.95), inset 0 -1px 2px rgba(168, 132, 66, 0.16), 0 6px 16px -4px rgba(28, 27, 25, 0.14);
+      --liquid-sheen: rgba(255, 255, 255, 0.68);
+      --liquid-text: rgba(28, 27, 25, 0.68);
+      --liquid-text-hover: #1C1B19;
+      --liquid-text-active: #7D5E26;
+      --liquid-ripple: rgba(168, 132, 66, 0.28);
+    }
+
+    [data-theme="dark"] {
+      --bg-primary: #121110;
+      --bg-surface: #1A1917;
+      --bg-subtle: #23211D;
+      --bg-glass: rgba(18, 17, 16, 0.78);
+      --text-primary: #F5F2EC;
+      --text-secondary: #C6C0B5;
+      --text-muted: #948D81;
+      --accent-gold: #D4AF6A;
+      --accent-gold-hover: #E5C78C;
+      --accent-gold-soft: rgba(212, 175, 106, 0.15);
+      --border-taupe: #2C2925;
+      --border-strong: #3E3A33;
+      --shadow-soft: 0 14px 36px -16px rgba(0, 0, 0, 0.55);
+      --shadow-elevated: 0 24px 52px -20px rgba(0, 0, 0, 0.72);
+      --grain-opacity: 0;
+
+      /* Liquid Glass Bottom Dock & Drawers (Dark Mode — Smoked Water Glass) */
+      --liquid-bg: linear-gradient(180deg, rgba(46, 44, 41, 0.58) 0%, rgba(20, 19, 18, 0.70) 100%);
+      --liquid-sheet-bg: linear-gradient(165deg, rgba(34, 32, 29, 0.90) 0%, rgba(19, 18, 16, 0.92) 100%);
+      --liquid-border: rgba(255, 255, 255, 0.18);
+      --liquid-outer-ring: rgba(0, 0, 0, 0.45);
+      --liquid-inset-top: rgba(255, 255, 255, 0.34);
+      --liquid-inset-bottom: rgba(212, 175, 106, 0.14);
+      --liquid-shadow: 0 18px 42px -8px rgba(0, 0, 0, 0.65), 0 4px 14px rgba(0, 0, 0, 0.35);
+      --liquid-pill-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.10) 100%);
+      --liquid-pill-border: rgba(255, 255, 255, 0.28);
+      --liquid-pill-shadow: inset 0 1.5px 1.5px rgba(255, 255, 255, 0.42), inset 0 -1px 2px rgba(0, 0, 0, 0.35), 0 6px 16px -2px rgba(0, 0, 0, 0.38);
+      --liquid-sheen: rgba(255, 255, 255, 0.22);
+      --liquid-text: rgba(245, 242, 236, 0.70);
+      --liquid-text-hover: #FFFFFF;
+      --liquid-text-active: #FFFFFF;
+      --liquid-ripple: rgba(255, 255, 255, 0.24);
+    }
+
+    /* ==========================================================================
+       2. RESET, BASE TYPOGRAPHY & STATIONERY PAPER GRAIN
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-family: var(--font-sans);
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px));
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Ultra-faint embossed cotton paper grain overlay (Light Mode only) */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      pointer-events: none;
+      opacity: var(--grain-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea, select { font-family: inherit; }
+    button { cursor: pointer; }
+    .serif { font-family: var(--font-serif); }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    @media (min-width: 768px) {
+      .container { padding: 0 32px; }
+    }
+
+    /* ==========================================================================
+       3. SLIM TOP READING PROGRESS BAR & DYNAMIC CHAPTER TOP HEADER
+       ========================================================================== */
+    #readingProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent-gold), var(--accent-gold-hover));
+      z-index: 220;
+      pointer-events: none;
+      transition: width 0.08s linear;
+    }
+
+    .top-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--header-h);
+      background: var(--bg-glass);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border-bottom: 1px solid var(--border-taupe);
+      z-index: 160;
+      transition: background-color 0.3s ease, border-color 0.3s ease, height 0.25s ease;
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: relative;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 4px 0;
+      z-index: 2;
+    }
+
+    .brand-crest {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent-gold);
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .brand-link:hover .brand-crest {
+      border-color: var(--accent-gold);
+      transform: translateY(-1px);
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    /* Dynamic Chapter Pill (Fades in once scrolled past Hero) */
+    .chapter-pill {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -40%);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-taupe);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s var(--ease-luxury), transform 0.35s var(--ease-luxury);
+      white-space: nowrap;
+    }
+
+    .chapter-pill.visible {
+      opacity: 1;
+      transform: translate(-50%, -50%);
+    }
+
+    .chapter-pill-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+    }
+
+    @media (max-width: 639px) {
+      .chapter-pill { display: none; }
+    }
+
+    .header-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 2;
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      border: 1px solid var(--border-taupe);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+      transform: translateY(-1px);
+    }
+
+    /* ==========================================================================
+       4. FLOATING LIQUID GLASS BOTTOM DOCK (PORTRAIT, LANDSCAPE & DESKTOP)
+       ========================================================================== */
+    .liquid-nav {
+      --mx: 50%;
+      --my: 0%;
+      position: fixed;
+      left: 50%;
+      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%);
+      z-index: 200;
+      padding: 6px;
+      border-radius: 999px;
+      max-width: calc(100vw - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px) - 20px);
+      width: min(calc(100vw - 20px), 440px);
+      background: var(--liquid-bg);
+      backdrop-filter: blur(22px) saturate(195%) contrast(1.04);
+      -webkit-backdrop-filter: blur(22px) saturate(195%) contrast(1.04);
+      border: 1px solid var(--liquid-border);
+      box-shadow:
+        0 0 0 0.5px var(--liquid-outer-ring),
+        inset 0 1.5px 1.5px var(--liquid-inset-top),
+        inset 0 -1.5px 2.5px var(--liquid-inset-bottom),
+        var(--liquid-shadow);
+      overflow: hidden;
+      isolation: isolate;
+      touch-action: none;
+      transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, padding 0.25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .liquid-nav::before {
+      content: '';
+      position: absolute;
+      inset: 1px 10px auto 10px;
+      height: 44%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--liquid-sheen) 0%, transparent 100%);
+      opacity: 0.55;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .liquid-nav::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(130px circle at var(--mx) var(--my), var(--liquid-sheen) 0%, transparent 72%);
+      opacity: 0.48;
+      pointer-events: none;
+      z-index: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .liquid-nav-track {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      align-items: center;
+      z-index: 1;
+    }
+
+    .liquid-indicator {
+      position: absolute;
+      top: 0;
+      left: 0;
+      border-radius: 999px;
+      background: var(--liquid-pill-bg);
+      border: 1px solid var(--liquid-pill-border);
+      box-shadow: var(--liquid-pill-shadow);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0;
+      will-change: transform, width, height;
+    }
+
+    .liquid-indicator.is-ready {
+      opacity: 1;
+      transition:
+        transform 0.46s var(--ease-liquid),
+        width 0.40s var(--ease-liquid),
+        height 0.30s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+    }
+
+    .liquid-indicator.is-scrubbing {
+      transition: transform 0.08s linear, width 0.14s ease !important;
+      filter: brightness(1.08);
+    }
+
+    .liquid-nav-item {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 8px 4px;
+      border-radius: 999px;
+      color: var(--liquid-text);
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      user-select: none;
+      transition: color 0.25s ease, transform 0.22s var(--ease-liquid);
+    }
+
+    .liquid-nav-item svg {
+      width: 19px;
+      height: 19px;
+      flex-shrink: 0;
+      transition: transform 0.32s var(--ease-liquid), stroke-width 0.2s ease;
+    }
+
+    .liquid-nav-item:hover { color: var(--liquid-text-hover); }
+    .liquid-nav-item:active { transform: scale(0.94); }
+    .liquid-nav-item.active { color: var(--liquid-text-active); }
+    .liquid-nav-item.active svg { transform: translateY(-1px) scale(1.08); stroke-width: 2.15; }
+
+    .water-ripple {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--liquid-ripple) 0%, transparent 70%);
+      transform: translate(-50%, -50%) scale(0);
+      pointer-events: none;
+      animation: waterRipple 0.62s ease-out forwards;
+    }
+
+    @keyframes waterRipple {
+      to { transform: translate(-50%, -50%) scale(2.8); opacity: 0; }
+    }
+
+    @media (max-width: 360px) {
+      .liquid-nav-item { font-size: 0.58rem; padding: 7px 2px; }
+      .liquid-nav-item svg { width: 17px; height: 17px; }
+    }
+
+    @media (min-width: 680px) {
+      .liquid-nav {
+        width: auto;
+        bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+        padding: 6px 7px;
+      }
+      .liquid-nav-track { display: flex; align-items: center; gap: 4px; }
+      .liquid-nav-item { flex-direction: row; gap: 8px; padding: 10px 18px; font-size: 0.84rem; }
+      .liquid-nav-item svg { width: 17px; height: 17px; }
+      .liquid-nav-item.active svg { transform: scale(1.08); }
+    }
+
+    /* ==========================================================================
+       5. SECTIONS, REVEALS & TYPOGRAPHY
+       ========================================================================== */
+    main { padding-top: var(--header-h); }
+
+    .section {
+      padding: 68px 0;
+      border-bottom: 1px solid var(--border-taupe);
+      scroll-margin-top: calc(var(--header-h) + 12px);
+    }
+
+    .section:last-of-type { border-bottom: none; }
+
+    @media (min-width: 768px) {
+      .section { padding: 92px 0; }
+    }
+
+    .hero-section {
+      padding: 44px 0 68px;
+      min-height: calc(100vh - var(--header-h));
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      .hero-section { padding: 60px 0 84px; }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s var(--ease-luxury), transform 0.65s var(--ease-luxury);
+    }
+
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+    .section-heading-wrap {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .section-heading-wrap::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-gold), transparent);
+      transition: width 0.65s var(--ease-luxury);
+    }
+
+    .section-heading-wrap.arrived::after { width: 100%; }
+    .section-heading-wrap.arrived .section-title { animation: headingHighlight 1.15s var(--ease-luxury); }
+
+    @keyframes headingHighlight {
+      0% { color: var(--text-primary); }
+      35% { color: var(--accent-gold); }
+      100% { color: var(--text-primary); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .section-heading-wrap.arrived .section-title { animation: none !important; }
+      .liquid-indicator.is-ready { transition: none !important; }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 12px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+    }
+
+    /* Hero Name + Subtle Malayalam Script Whisper */
+    .hero-name-wrap {
+      position: relative;
+      display: inline-block;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+
+    .hero-name {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem, 6vw, 4.3rem);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      margin: 0;
+      transition: color 0.3s ease;
+    }
+
+    .script-whisper {
+      display: block;
+      font-size: 0.96rem;
+      letter-spacing: 0.04em;
+      color: var(--accent-gold);
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translateY(-4px);
+      transition: max-height 0.4s var(--ease-luxury), opacity 0.4s ease, transform 0.4s var(--ease-luxury), margin 0.4s ease;
+    }
+
+    .hero-name-wrap:hover .script-whisper,
+    .hero-name-wrap.revealed .script-whisper {
+      max-height: 32px;
+      opacity: 0.85;
+      transform: translateY(0);
+      margin-top: 6px;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.22rem, 2.3vw, 1.65rem);
+      font-weight: 500;
+      color: var(--accent-gold);
+      margin: 0 0 18px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.95rem, 4.1vw, 2.95rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      margin: 0;
+      color: var(--text-primary);
+    }
+
+    .subsection-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.42rem, 2.6vw, 1.85rem);
+      font-weight: 600;
+      margin: 0 0 20px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .subsection-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border-taupe);
+    }
+
+    .lead-copy {
+      font-size: clamp(0.95rem, 1.4vw, 1.04rem);
+      line-height: 1.76;
+      color: var(--text-secondary);
+      margin: 0;
+      max-width: 62ch;
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: 12px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: all 0.25s var(--ease-luxury);
+    }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 0 14px;
+      font-size: 0.8rem;
+      border-radius: 10px;
+    }
+
+    .btn-primary {
+      background: var(--text-primary);
+      color: var(--bg-primary);
+      border-color: var(--text-primary);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-gold);
+      border-color: var(--accent-gold);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background: var(--accent-gold);
+      color: #FFFFFF;
+      border-color: var(--accent-gold);
+    }
+
+    [data-theme="dark"] .btn-gold { color: #121110; }
+
+    .btn-gold:hover {
+      background: var(--accent-gold-hover);
+      border-color: var(--accent-gold-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+      transform: translateY(-2px);
+    }
+
+    /* Cards & Subtle Gold Rim Glint */
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-taupe);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+      transition: border-color 0.25s ease, transform 0.25s var(--ease-luxury), box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: var(--accent-gold);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .card-luxury {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(145deg, var(--bg-surface) 0%, var(--bg-subtle) 100%);
+      border: 1px solid var(--accent-gold);
+      border-radius: 24px;
+      padding: clamp(24px, 4vw, 34px);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .card-luxury::before {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      background: radial-gradient(360px circle at var(--gx, 80%) var(--gy, 15%), rgba(212, 175, 106, 0.22), transparent 60%);
+      pointer-events: none;
+      opacity: 0.85;
+      transition: opacity 0.3s ease;
+    }
+
+    .card-luxury > * { position: relative; z-index: 1; }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      background: var(--accent-gold-soft);
+      color: var(--accent-gold);
+    }
+
+    .badge-muted {
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-taupe);
+    }
+
+    .trigger-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 16px;
+      padding: 0;
+      border: none;
+      background: none;
+      color: var(--accent-gold);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      transition: gap 0.25s var(--ease-luxury), color 0.2s ease;
+    }
+
+    .trigger-link:hover { gap: 10px; color: var(--accent-gold-hover); }
+
+    /* ==========================================================================
+       6. HERO PORTRAIT WITH AMBIENT GOLD AURA & SCROLL PARALLAX
+       ========================================================================== */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+      width: 100%;
+    }
+
+    @media (min-width: 820px) {
+      .hero-grid {
+        grid-template-columns: 1.3fr 0.85fr;
+        gap: 52px;
+      }
+    }
+
+    .portrait-wrap {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .portrait-wrap::before {
+      content: '';
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(168, 132, 66, 0.20) 0%, transparent 70%);
+      filter: blur(26px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .portrait-card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 330px;
+      background: var(--bg-surface);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: 28px;
+      padding: 14px;
+      box-shadow: var(--shadow-elevated);
+      will-change: transform;
+      transition: box-shadow 0.35s var(--ease-luxury);
+    }
+
+    .portrait-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 20px;
+      overflow: hidden;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-taupe);
+    }
+
+    .portrait-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    .portrait-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 35%, var(--bg-surface) 0%, var(--bg-subtle) 100%);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .monogram-ring {
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      border: 1.5px solid var(--accent-gold);
+      box-shadow: inset 0 0 0 6px var(--bg-surface), inset 0 0 0 7px var(--border-taupe);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 2.9rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--accent-gold);
+      margin-bottom: 14px;
+    }
+
+    /* ==========================================================================
+       7. INTERACTIVE TRIAD ("WHERE THEY MEET")
+       ========================================================================== */
+    .triad-card {
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 760px) {
+      .triad-card { grid-template-columns: 0.95fr 1.25fr; gap: 36px; }
+    }
+
+    .triad-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 6px 0;
+    }
+
+    .triad-svg {
+      width: 100%;
+      max-width: 270px;
+      height: auto;
+      overflow: visible;
+    }
+
+    .triad-ring {
+      fill: var(--accent-gold-soft);
+      fill-opacity: 0.22;
+      stroke: var(--accent-gold);
+      stroke-width: 1.25;
+      stroke-opacity: 0.65;
+      cursor: pointer;
+      transition: fill-opacity 0.25s ease, stroke-width 0.25s ease, stroke-opacity 0.25s ease;
+    }
+
+    .triad-ring:hover,
+    .triad-ring.active {
+      fill-opacity: 0.45;
+      stroke-width: 2;
+      stroke-opacity: 1;
+    }
+
+    .triad-label {
+      font-family: var(--font-serif);
+      font-size: 13px;
+      font-weight: 600;
+      fill: var(--text-primary);
+      pointer-events: none;
+    }
+
+    .triad-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .pill-tab {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-taupe);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: all 0.25s var(--ease-luxury);
+    }
+
+    .pill-tab:hover {
+      border-color: var(--accent-gold);
+      color: var(--text-primary);
+    }
+
+    .pill-tab.active {
+      background: var(--accent-gold);
+      border-color: var(--accent-gold);
+      color: #FFFFFF;
+    }
+
+    [data-theme="dark"] .pill-tab.active { color: #121110; }
+
+    /* ==========================================================================
+       8. GRIDS, TIMELINE, HONORS, CONTACT & IN-PAGE FORM
+       ========================================================================== */
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+
+    @media (min-width: 640px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 960px) {
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .lang-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .lang-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-taupe);
+      font-size: 0.85rem;
+    }
+
+    .lang-chip span { color: var(--text-muted); font-size: 0.78rem; }
+
+    .timeline {
+      position: relative;
+      border-left: 1.5px solid var(--border-strong);
+      padding-left: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .timeline-item { position: relative; }
+
+    .timeline-dot {
+      position: absolute;
+      left: -31px;
+      top: 24px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      border: 2px solid var(--accent-gold);
+    }
+
+    .timeline-item.current .timeline-dot { background: var(--accent-gold); }
+
+    .honors-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .honors-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .honor-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-taupe);
+      font-size: 0.89rem;
+      line-height: 1.5;
+      color: var(--text-primary);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .honor-item:hover { border-color: var(--accent-gold); transform: translateY(-1px); }
+
+    .honor-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    /* Live IST Clock Whisper */
+    .ist-whisper {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 14px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-taupe);
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      box-shadow: 0 0 0 0 rgba(168, 132, 66, 0.55);
+      animation: goldPulse 2.4s infinite;
+    }
+
+    @keyframes goldPulse {
+      0% { box-shadow: 0 0 0 0 rgba(168, 132, 66, 0.55); }
+      70% { box-shadow: 0 0 0 8px rgba(168, 132, 66, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(168, 132, 66, 0); }
+    }
+
+    /* Contact Layout & Direct Inquiry Form */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 860px) {
+      .contact-layout { grid-template-columns: 1.08fr 0.92fr; }
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .contact-card {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 20px;
+      border-radius: 18px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-taupe);
+      box-shadow: var(--shadow-soft);
+      transition: border-color 0.25s ease, transform 0.25s var(--ease-luxury), box-shadow 0.25s ease;
+    }
+
+    .contact-card:hover {
+      border-color: var(--accent-gold);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .contact-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .form-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: var(--accent-gold);
+      box-shadow: 0 0 0 3px var(--accent-gold-soft);
+    }
+
+    .form-textarea {
+      min-height: 104px;
+      resize: vertical;
+    }
+
+    /* Self-Drawing Hairline Sign-Off & Footer */
+    .signoff-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px 0 32px;
+      text-align: center;
+    }
+
+    .signoff-svg {
+      width: 190px;
+      height: 54px;
+      overflow: visible;
+    }
+
+    .signoff-path {
+      fill: none;
+      stroke: var(--accent-gold);
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 460;
+      stroke-dashoffset: 460;
+      transition: stroke-dashoffset 2.1s cubic-bezier(0.32, 0, 0.18, 1);
+    }
+
+    .signoff-wrap.drawn .signoff-path { stroke-dashoffset: 0; }
+
+    .site-footer {
+      border-top: 1px solid var(--border-taupe);
+      padding: 26px 0;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      color: var(--accent-gold);
+      padding: 6px 10px;
+      border-radius: 8px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .back-to-top:hover { background: var(--accent-gold-soft); transform: translateY(-1px); }
+
+    /* ==========================================================================
+       9. FROSTED GLASS DRAWERS / MODALS (QR CARD, LOOKBOOK, RESEARCH INSIGHTS)
+       ========================================================================== */
+    .glass-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 260;
+      background: rgba(12, 11, 10, 0.56);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 16px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    @media (min-width: 640px) {
+      .glass-backdrop { align-items: center; }
+    }
+
+    .glass-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .glass-sheet {
+      width: 100%;
+      max-width: 520px;
+      max-height: 86vh;
+      overflow-y: auto;
+      border-radius: 26px;
+      padding: 26px;
+      background: var(--liquid-sheet-bg);
+      backdrop-filter: blur(26px) saturate(185%);
+      -webkit-backdrop-filter: blur(26px) saturate(185%);
+      border: 1px solid var(--liquid-border);
+      box-shadow:
+        inset 0 1.5px 1.5px var(--liquid-inset-top),
+        0 24px 64px -12px rgba(0, 0, 0, 0.45);
+      transform: translateY(28px) scale(0.97);
+      transition: transform 0.36s var(--ease-liquid);
+    }
+
+    .glass-backdrop.open .glass-sheet {
+      transform: translateY(0) scale(1);
+    }
+
+    .sheet-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .qr-box {
+      width: 176px;
+      height: 176px;
+      margin: 0 auto 16px;
+      padding: 10px;
+      border-radius: 20px;
+      background: #FAF8F4;
+      border: 1.5px solid var(--accent-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .qr-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Lookbook Preview Cards */
+    .lookbook-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 16px 0 20px;
+    }
+
+    .lookbook-tile {
+      aspect-ratio: 4 / 5;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: linear-gradient(155deg, var(--bg-surface), var(--bg-subtle));
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .lookbook-tile img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .lookbook-caption {
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent-gold);
+    }
+
+    .lookbook-sub {
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    /* Research Editorial Stat Bars */
+    .stat-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin: 18px 0 6px;
+    }
+
+    .stat-row-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .stat-track {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--border-taupe);
+      overflow: hidden;
+    }
+
+    .stat-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent-gold), var(--accent-gold-hover));
+      transition: width 0.9s var(--ease-luxury);
+    }
+
+    /* Toast Notification */
+    #toast {
+      position: fixed;
+      bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+      left: 50%;
+      transform: translate(-50%, 18px);
+      z-index: 320;
+      background: var(--liquid-sheet-bg);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border: 1px solid var(--accent-gold);
+      color: var(--text-primary);
+      padding: 11px 18px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-elevated);
+      font-size: 0.84rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s var(--ease-luxury);
+    }
+
+    #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    /* ==========================================================================
+       10. MOBILE LANDSCAPE OPTIMIZATION (COMPACT LIQUID DOCK + SHORT VIEWPORT)
+       ========================================================================== */
+    @media (max-height: 520px) and (orientation: landscape) {
+      :root { --header-h: 52px; }
+      body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+      .brand-crest { width: 32px; height: 32px; font-size: 1rem; }
+      .brand-name { font-size: 1.12rem; }
+      .icon-btn { width: 36px; height: 36px; }
+
+      .liquid-nav {
+        width: auto;
+        bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+        padding: 4px 5px;
+      }
+      .liquid-nav-track { display: flex; align-items: center; gap: 2px; }
+      .liquid-nav-item { flex-direction: row; gap: 6px; padding: 7px 13px; font-size: 0.75rem; }
+      .liquid-nav-item svg { width: 15px; height: 15px; }
+      #toast { bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }
+
+      .hero-section { min-height: auto; padding: 20px 0 36px; }
+      .hero-grid { grid-template-columns: 1.45fr 0.75fr; gap: 24px; }
+      .portrait-card { max-width: 195px; padding: 8px; border-radius: 20px; }
+      .portrait-frame { aspect-ratio: 4 / 4.4; border-radius: 14px; }
+      .hero-name { font-size: clamp(1.85rem, 4vw, 2.5rem); }
+      .hero-subtitle { font-size: 1.05rem; margin-bottom: 10px; }
+      .btn-row { margin-top: 16px; }
+      .section { padding: 44px 0; }
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* ==========================================================================
+       11. BUILT-IN PRINT-TO-CV STYLESHEET (@media print)
+       ========================================================================== */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        color: #111111 !important;
+        padding: 0 !important;
+        font-size: 10.5pt;
+      }
+      body::before,
+      #readingProgress,
+      .top-header,
+      .liquid-nav,
+      .glass-backdrop,
+      #toast,
+      .btn-row,
+      .trigger-link,
+      .triad-card,
+      .ist-whisper,
+      .contact-form-card,
+      .signoff-wrap,
+      .back-to-top {
+        display: none !important;
+      }
+      main { padding-top: 0 !important; }
+      .container { max-width: 100% !important; padding: 0 !important; }
+      .section { padding: 14px 0 !important; border-bottom: 1px solid #DDD !important; page-break-inside: avoid; }
+      .hero-section { min-height: auto !important; padding: 0 0 14px !important; }
+      .hero-grid { grid-template-columns: 1.8fr 0.5fr !important; gap: 16px !important; }
+      .portrait-card { max-width: 110px !important; padding: 4px !important; box-shadow: none !important; transform: none !important; }
+      .card, .card-luxury, .contact-card, .honor-item {
+        background: #FFFFFF !important;
+        box-shadow: none !important;
+        border: 1px solid #D9D2C5 !important;
+        padding: 12px 14px !important;
+        break-inside: avoid;
+      }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .contact-layout { grid-template-columns: 1fr !important; }
+      .contact-grid { grid-template-columns: repeat(2, 1fr) !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Slim Top Reading Progress Bar -->
+  <div id="readingProgress" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       MINIMAL STICKY TOP BAR WITH DYNAMIC CHAPTER PILL & QR CARD TRIGGER
+       ======================================================================== -->
+  <header class="top-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link smooth-scroll" aria-label="Savad Sarvardeen Home">
+        <span class="brand-crest">SS</span>
+        <span class="brand-name">Savad Sarvardeen</span>
+      </a>
+
+      <!-- Dynamic Chapter Indicator -->
+      <div class="chapter-pill" id="chapterPill" aria-live="polite">
+        <span class="chapter-pill-dot"></span>
+        <span id="chapterPillText">01 &middot; About</span>
+      </div>
+
+      <!-- Top Right Controls: Digital Visiting Card + Theme Toggle -->
+      <div class="header-actions">
+        <button type="button" id="openCardBtn" class="icon-btn" aria-label="Open Digital Visiting Card" title="Digital Visiting Card &amp; QR">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+            <path stroke-linecap="round" d="M14 14h3v3h-3zM20 14v3M14 20h6"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle Light and Dark Mode" title="Toggle Theme">
+          <svg id="sunIcon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" style="display:none;">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+          </svg>
+          <svg id="moonIcon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       CONTINUOUS SINGLE-PAGE SCROLLABLE CONTENT
+       ======================================================================== -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="section hero-section" data-chapter="Portfolio">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="reveal is-visible">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span>Personal Portfolio</span>
+            </div>
+
+            <div class="hero-name-wrap" id="heroNameWrap" title="Tap or hover for Malayalam script">
+              <h1 class="hero-name">Savad Sarvardeen</h1>
+              <span class="script-whisper" lang="ml">സവാദ് സർവർദീൻ</span>
+            </div>
+
+            <p class="hero-subtitle">Accountant, LL.B. Student &amp; Entrepreneur</p>
+            <p class="lead-copy">
+              Bridging commerce, accounting rigor, legal studies, and retail entrepreneurship as the founder of Pazheri Jewels.
+            </p>
+
+            <div class="btn-row">
+              <a href="#work" class="btn btn-primary smooth-scroll">
+                <span>Explore Work</span>
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-outline smooth-scroll">
+                <span>Get in Touch</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="portrait-wrap reveal is-visible">
+            <div class="portrait-card" id="portraitCard">
+              <div class="portrait-frame">
+                <img
+                  src="profile.png"
+                  alt="Savad Sarvardeen"
+                  class="portrait-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="portrait-fallback">
+                  <div class="monogram-ring">SS</div>
+                  <span style="font-size:0.74rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--text-muted); font-weight:600;">Savad Sarvardeen</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section" data-chapter="01 · About">
+      <div class="container">
+        <div class="reveal" style="margin-bottom:28px;">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span>01 / About</span></div>
+          <div class="section-heading-wrap" id="heading-about">
+            <h2 class="section-title">About Me</h2>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <p class="lead-copy" style="max-width:74ch;">
+            Accountant and LL.B. student backed by a Master of Commerce (First Division) and three years of hands-on experience at M/S Accounts, alongside building Pazheri Jewels. Combines financial discipline, legal reasoning, leadership, and marketing with a dependable, detail-driven approach to every project.
+          </p>
+
+          <div class="lang-row" aria-label="Languages">
+            <div class="lang-chip"><strong>Malayalam</strong><span>Native &amp; Bilingual</span></div>
+            <div class="lang-chip"><strong>English</strong><span>Bilingual</span></div>
+            <div class="lang-chip"><strong>Hindi</strong><span>Professional Working</span></div>
+            <div class="lang-chip"><strong>Arabic</strong><span>Professional Working</span></div>
+            <div class="lang-chip"><strong>Tamil</strong><span>Limited Working</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES & INTERACTIVE TRIAD SECTION -->
+    <section id="capabilities" class="section" data-chapter="02 · Capabilities">
+      <div class="container">
+        <div class="reveal" style="margin-bottom:32px;">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span>02 / Capabilities</span></div>
+          <div class="section-heading-wrap" id="heading-capabilities">
+            <h2 class="section-title">Core Capabilities</h2>
+          </div>
+        </div>
+
+        <!-- Interactive Triad: Where Commerce, Law & Venture Meet -->
+        <div class="card triad-card reveal">
+          <div class="triad-visual">
+            <svg class="triad-svg" viewBox="0 0 260 230" role="img" aria-label="Interactive Triad of Commerce, Law, and Venture">
+              <circle class="triad-ring active" data-triad="commerce" cx="130" cy="78" r="64"></circle>
+              <circle class="triad-ring" data-triad="law" cx="84" cy="152" r="64"></circle>
+              <circle class="triad-ring" data-triad="venture" cx="176" cy="152" r="64"></circle>
+              <text class="triad-label" x="130" y="56" text-anchor="middle">Commerce</text>
+              <text class="triad-label" x="62" y="176" text-anchor="middle">Law</text>
+              <text class="triad-label" x="198" y="176" text-anchor="middle">Venture</text>
+            </svg>
+          </div>
+
+          <div>
+            <span class="badge" style="margin-bottom:10px;">Where They Meet</span>
+            <h3 class="serif" id="triadTitle" style="font-size:1.75rem; margin:0 0 10px;">Financial Discipline &amp; Commercial Rigor</h3>
+            <p id="triadCopy" style="font-size:0.93rem; line-height:1.72; color:var(--text-secondary); margin:0 0 18px;">
+              Grounded in M.Com training and three years of real-world accounting at M/S Accounts—turning raw ledgers into structured, reliable financial clarity.
+            </p>
+            <div class="triad-pills" role="tablist" aria-label="Explore discipline intersections">
+              <button type="button" class="pill-tab active" data-triad="commerce">Commerce</button>
+              <button type="button" class="pill-tab" data-triad="law">Law</button>
+              <button type="button" class="pill-tab" data-triad="venture">Venture</button>
+              <button type="button" class="pill-tab" data-triad="intersection">All Three</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="card">
+            <span class="badge" style="margin-bottom:12px;">01 &middot; Finance</span>
+            <h3 class="serif" style="font-size:1.38rem; margin:0 0 8px;">Financial &amp; Accounting Discipline</h3>
+            <p style="font-size:0.9rem; line-height:1.68; color:var(--text-secondary); margin:0;">
+              Practical accounting workflows, structured commercial analysis, and meticulous record stewardship.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge" style="margin-bottom:12px;">02 &middot; Law</span>
+            <h3 class="serif" style="font-size:1.38rem; margin:0 0 8px;">Legal &amp; First-Principles Thinking</h3>
+            <p style="font-size:0.9rem; line-height:1.68; color:var(--text-secondary); margin:0;">
+              Statutory interpretation, structured argumentation, and compliance-minded analysis through LL.B. studies.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge" style="margin-bottom:12px;">03 &middot; Venture</span>
+            <h3 class="serif" style="font-size:1.38rem; margin:0 0 8px;">Brand Building &amp; Entrepreneurship</h3>
+            <p style="font-size:0.9rem; line-height:1.68; color:var(--text-secondary); margin:0;">
+              Retail curation, digital brand positioning, and customer-centric operations at Pazheri Jewels.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge" style="margin-bottom:12px;">04 &middot; Leadership</span>
+            <h3 class="serif" style="font-size:1.38rem; margin:0 0 8px;">Leadership &amp; Communication</h3>
+            <p style="font-size:0.9rem; line-height:1.68; color:var(--text-secondary); margin:0;">
+              Public presentation, stakeholder coordination, and reliable end-to-end project ownership.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge" style="margin-bottom:12px;">05 &middot; Analysis</span>
+            <h3 class="serif" style="font-size:1.38rem; margin:0 0 8px;">Analytical Problem-Solving</h3>
+            <p style="font-size:0.9rem; line-height:1.68; color:var(--text-secondary); margin:0;">
+              Methodical evaluation, hands-on technical troubleshooting, and data-backed decision-making.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK & VENTURE SECTION -->
+    <section id="work" class="section" data-chapter="03 · Work &amp; Venture">
+      <div class="container">
+        <div class="reveal" style="margin-bottom:32px;">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span>03 / Work &amp; Venture</span></div>
+          <div class="section-heading-wrap" id="heading-work">
+            <h2 class="section-title">Work &amp; Venture</h2>
+          </div>
+        </div>
+
+        <div class="grid-2 reveal" style="align-items:stretch;">
+          <!-- Featured Venture Card: Pazheri Jewels -->
+          <article class="card-luxury" id="pazheriCard" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+              <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+                <span class="badge">Founder &amp; Entrepreneur</span>
+                <span class="badge badge-muted">Featured Venture</span>
+              </div>
+              <h3 class="serif" style="font-size:2rem; margin:0 0 12px; font-weight:600;">Pazheri Jewels</h3>
+              <p class="lead-copy" style="font-size:0.94rem; margin-bottom:22px;">
+                Independent retail jewelry venture focused on curated pieces, digital presentation, and personal customer trust.
+              </p>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+              <a
+                href="https://www.instagram.com/pazheri_jewels?knvt=emY4NnVuaHZ5OG84"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold"
+              >
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span>Visit @pazheri_jewels</span>
+              </a>
+              <button type="button" class="btn btn-outline" id="openLookbookBtn">
+                <span>Preview Lookbook</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Experience Card: M/S Accounts -->
+          <article class="card" style="display:flex; flex-direction:column; justify-content:center;">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:14px;">
+              <span class="badge badge-muted">Experience</span>
+              <span class="badge">2022 &ndash; 2025</span>
+            </div>
+            <h3 class="serif" style="font-size:1.85rem; margin:0 0 12px; font-weight:600;">Accountant &mdash; M/S Accounts</h3>
+            <p class="lead-copy" style="font-size:0.94rem;">
+              Three years of hands-on accounting experience contributing to client accounts, financial workflows, and successful multi-project deliveries.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH & ACADEMIC PROJECTS SECTION -->
+    <section id="research" class="section" data-chapter="04 · Research">
+      <div class="container">
+        <div class="reveal" style="margin-bottom:32px;">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span>04 / Research</span></div>
+          <div class="section-heading-wrap" id="heading-research">
+            <h2 class="section-title">Research &amp; Academic Projects</h2>
+          </div>
+        </div>
+
+        <div class="grid-2 reveal">
+          <article class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+              <span class="badge" style="margin-bottom:12px;">Research Project</span>
+              <h3 class="serif" style="font-size:1.5rem; margin:0 0 10px; line-height:1.25;">
+                Customer Preference Towards Gold as an Investment
+              </h3>
+              <p style="font-size:0.92rem; line-height:1.7; color:var(--text-secondary); margin:0;">
+                Research study analyzing investor behavior, preference drivers, and decision factors around gold as an investment asset.
+              </p>
+            </div>
+            <div>
+              <button type="button" class="trigger-link" id="openResearchBtn">
+                <span>View Study Insights</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-muted" style="margin-bottom:12px;">Dec 2021</span>
+            <h3 class="serif" style="font-size:1.5rem; margin:0 0 10px; line-height:1.25;">
+              Study on Online Shopping
+            </h3>
+            <p style="font-size:0.92rem; line-height:1.7; color:var(--text-secondary); margin:0;">
+              Consumer research study examining customer satisfaction and purchasing behavior across online shopping platforms.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & HONORS SECTION -->
+    <section id="education" class="section" data-chapter="05 · Credentials">
+      <div class="container">
+        <div class="reveal" style="margin-bottom:36px;">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span>05 / Credentials</span></div>
+          <div class="section-heading-wrap" id="heading-education">
+            <h2 class="section-title">Education &amp; Honors</h2>
+          </div>
+        </div>
+
+        <div class="reveal" style="margin-bottom:48px;">
+          <h3 class="subsection-title">Education</h3>
+          <div class="timeline">
+            <div class="timeline-item current">
+              <span class="timeline-dot"></span>
+              <div class="card">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; margin-bottom:4px;">
+                  <h4 class="serif" style="font-size:1.35rem; margin:0;">Legum Baccalaureus (LL.B.)</h4>
+                  <span class="badge">2025 &ndash; Present</span>
+                </div>
+                <p style="font-size:0.9rem; color:var(--text-secondary); margin:0;">Mahatma Gandhi University</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="card">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; margin-bottom:4px;">
+                  <h4 class="serif" style="font-size:1.35rem; margin:0;">Master of Commerce (M.Com), First Division</h4>
+                  <span class="badge badge-muted">2022 &ndash; 2026</span>
+                </div>
+                <p style="font-size:0.9rem; color:var(--text-secondary); margin:0;">IGNOU</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="card">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; margin-bottom:4px;">
+                  <h4 class="serif" style="font-size:1.35rem; margin:0;">Bachelor of Commerce (B.Com) in Co-operation, B Grade</h4>
+                  <span class="badge badge-muted">2019 &ndash; 2022</span>
+                </div>
+                <p style="font-size:0.9rem; color:var(--text-secondary); margin:0;">Mahatma Gandhi University</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="card">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; margin-bottom:4px;">
+                  <h4 class="serif" style="font-size:1.35rem; margin:0;">Higher Secondary (Commerce with AFS), 72%</h4>
+                  <span class="badge badge-muted">2017 &ndash; 2019</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="card">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; margin-bottom:4px;">
+                  <h4 class="serif" style="font-size:1.35rem; margin:0;">Secondary School (CBSE), 98%</h4>
+                  <span class="badge badge-muted">2017</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <h3 class="subsection-title">Certificates &amp; Honors</h3>
+          <div class="honors-grid">
+            <div class="honor-item"><span class="honor-dot"></span><span>Accounts &amp; Outsourcing Capstone Project &mdash; A+ Grade (Sep 2023)</span></div>
+            <div class="honor-item"><span class="honor-dot"></span><span>Best Performer &mdash; Logic Upaya (2023)</span></div>
+            <div class="honor-item"><span class="honor-dot"></span><span>Outstanding Performance, Topic Presentation &mdash; Logic Upaya (Aug 2023)</span></div>
+            <div class="honor-item"><span class="honor-dot"></span><span>Youth Empowerment &amp; Skills Workshop (YES!+)</span></div>
+            <div class="honor-item"><span class="honor-dot"></span><span>Cluster Winner &mdash; Bright Keraliyam Mega Quiz</span></div>
+            <div class="honor-item"><span class="honor-dot"></span><span>National Webinar: &ldquo;Accounting Profession &amp; Career Opportunities in the Vexation Times of Covid-19&rdquo; (Sep 2021)</span></div>
+            <div class="honor-item"><span class="honor-dot"></span><span>National Service Scheme (NSS)</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION WITH QUICK INQUIRY PILLS, IST CLOCK & DIRECT FORM -->
+    <section id="contact" class="section" data-chapter="06 · Connect">
+      <div class="container">
+        <div class="reveal" style="margin-bottom:28px;">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span>06 / Connect</span></div>
+          <div class="section-heading-wrap" id="heading-contact">
+            <h2 class="section-title">Get in Touch</h2>
+          </div>
+          <p class="lead-copy" style="margin-top:8px;">
+            Reach out directly for accounting inquiries, legal collaborations, or Pazheri Jewels.
+          </p>
+
+          <!-- Live IST Clock & Status Whisper -->
+          <div class="ist-whisper">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open for inquiries &middot; Local time <strong id="istClock">--:-- IST</strong></span>
+          </div>
+        </div>
+
+        <div class="contact-layout reveal">
+          <!-- Direct Contact Cards -->
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div>
+                <div class="contact-label">Email</div>
+                <a href="mailto:savadsarvardeen@gmail.com" class="contact-value">savadsarvardeen@gmail.com</a>
+              </div>
+              <button type="button" id="copyEmailBtn" class="btn btn-outline btn-sm">Copy Email</button>
+            </div>
+
+            <div class="contact-card">
+              <div>
+                <div class="contact-label">Phone &amp; WhatsApp</div>
+                <a href="tel:+918111808059" class="contact-value">+91 8111808059</a>
+              </div>
+              <div style="display:flex; gap:8px;">
+                <a href="tel:+918111808059" class="btn btn-outline btn-sm">Call</a>
+                <a id="quickWhatsappBtn" href="https://wa.me/918111808059?text=Hello%20Savad%2C%20I%20would%20like%20to%20discuss%20an%20accounting%20inquiry." target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">WhatsApp</a>
+              </div>
+            </div>
+
+            <a href="https://www.linkedin.com/in/savad-sarvardeen-2179a0223" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div>
+                <div class="contact-label">LinkedIn</div>
+                <div class="contact-value">Savad Sarvardeen</div>
+              </div>
+              <span style="color:var(--accent-gold); font-weight:600; font-size:0.86rem;">Connect &rarr;</span>
+            </a>
+
+            <a href="https://www.instagram.com/savad_sarvardeen?bqrl=MXFzcnByajduYWlqcQ==" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div>
+                <div class="contact-label">Personal Instagram</div>
+                <div class="contact-value">@savad_sarvardeen</div>
+              </div>
+              <span style="color:var(--accent-gold); font-weight:600; font-size:0.86rem;">Open &rarr;</span>
+            </a>
+
+            <a href="https://www.instagram.com/pazheri_jewels?knvt=emY4NnVuaHZ5OG84" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div>
+                <div class="contact-label">Pazheri Jewels Instagram</div>
+                <div class="contact-value">@pazheri_jewels</div>
+              </div>
+              <span style="color:var(--accent-gold); font-weight:600; font-size:0.86rem;">Open &rarr;</span>
+            </a>
+          </div>
+
+          <!-- Direct In-Page Message Form (Web3Forms + Mailto Fallback) -->
+          <div class="card contact-form-card">
+            <div style="margin-bottom:16px;">
+              <div class="contact-label" style="margin-bottom:8px;">Select Inquiry Topic</div>
+              <div class="triad-pills" style="margin-bottom:0;" id="inquiryPills">
+                <button type="button" class="pill-tab active" data-topic="Accounting Inquiry">Accounting</button>
+                <button type="button" class="pill-tab" data-topic="Legal Collaboration">Legal</button>
+                <button type="button" class="pill-tab" data-topic="Pazheri Jewels Inquiry">Pazheri Jewels</button>
+              </div>
+            </div>
+
+            <form id="contactForm" novalidate>
+              <!-- Paste your free key from https://web3forms.com below to receive messages directly in Gmail -->
+              <input type="hidden" name="access_key" id="web3formsKey" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+              <input type="hidden" name="subject" id="formSubject" value="Portfolio: Accounting Inquiry" />
+              <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+
+              <div class="form-field">
+                <label class="form-label" for="senderName">Your Name</label>
+                <input class="form-input" type="text" id="senderName" name="name" placeholder="Full name" required />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="senderContact">Email or Phone</label>
+                <input class="form-input" type="text" id="senderContact" name="contact" placeholder="you@example.com or +91..." required />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="senderMessage">Message</label>
+                <textarea class="form-textarea" id="senderMessage" name="message" placeholder="Briefly describe how I can help..." required></textarea>
+              </div>
+
+              <button type="submit" id="formSubmitBtn" class="btn btn-primary" style="width:100%;">
+                <span>Send Direct Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Self-Drawing Hairline Monogram Sign-Off -->
+    <div class="signoff-wrap" id="signoffWrap" aria-hidden="true">
+      <svg class="signoff-svg" viewBox="0 0 220 60">
+        <path class="signoff-path" d="M22,42 C38,14 64,12 58,28 C53,42 30,45 48,47 C68,49 92,16 106,16 C118,16 98,42 114,42 C130,42 146,24 162,28 C176,31 186,39 202,34" />
+      </svg>
+      <span style="font-size:0.68rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--text-muted); margin-top:4px;">Savad Sarvardeen</span>
+    </div>
+
+  </main>
+
+  <!-- Minimal Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0;">&copy; <span id="yearSpan"></span> Savad Sarvardeen. All rights reserved.</p>
+      <a href="#home" class="back-to-top smooth-scroll">
+        <span>Back to Top</span>
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       FLOATING LIQUID GLASS BOTTOM DOCK (PORTRAIT, LANDSCAPE & DESKTOP)
+       ======================================================================== -->
+  <nav class="liquid-nav" id="liquidNav" aria-label="Primary Navigation">
+    <div class="liquid-nav-track" id="liquidNavTrack">
+      <div class="liquid-indicator" id="liquidIndicator" aria-hidden="true"></div>
+
+      <a href="#home" class="liquid-nav-item smooth-scroll active" data-section="home">
+        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"/></svg>
+        <span>Home</span>
+      </a>
+      <a href="#about" class="liquid-nav-item smooth-scroll" data-section="about">
+        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path stroke-linecap="round" d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        <span>About</span>
+      </a>
+      <a href="#work" class="liquid-nav-item smooth-scroll" data-section="work">
+        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+        <span>Work</span>
+      </a>
+      <a href="#education" class="liquid-nav-item smooth-scroll" data-section="education">
+        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg>
+        <span>Credentials</span>
+      </a>
+      <a href="#contact" class="liquid-nav-item smooth-scroll" data-section="contact">
+        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6"/></svg>
+        <span>Contact</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ========================================================================
+       MODAL 1: DIGITAL VISITING CARD (QR + 1-TAP SAVE .VCF + PRINT CV)
+       ======================================================================== -->
+  <div class="glass-backdrop" id="cardModal" role="dialog" aria-modal="true" aria-labelledby="cardModalTitle">
+    <div class="glass-sheet" style="max-width:410px; text-align:center;">
+      <div class="sheet-header">
+        <span class="badge">Digital Visiting Card</span>
+        <button type="button" class="icon-btn" data-close-modal="cardModal" aria-label="Close">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="qr-box">
+        <img
+          src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https://savadsarvardeen.github.io&bgcolor=FAF8F4&color=1C1B19&margin=4"
+          alt="QR code for savadsarvardeen.github.io"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div style="display:none; flex-direction:column; align-items:center; justify-content:center; color:#A88442;">
+          <span class="serif" style="font-size:2.4rem; font-weight:700;">SS</span>
+          <span style="font-size:0.7rem; color:#524E47;">savadsarvardeen.github.io</span>
+        </div>
+      </div>
+
+      <h3 class="serif" id="cardModalTitle" style="font-size:1.75rem; margin:0 0 4px;">Savad Sarvardeen</h3>
+      <p style="font-size:0.84rem; color:var(--text-secondary); margin:0 0 18px;">Accountant, LL.B. Student &amp; Founder of Pazheri Jewels</p>
+
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <button type="button" id="downloadVcfBtn" class="btn btn-gold" style="width:100%;">
+          <span>Save Contact (.vcf)</span>
+        </button>
+        <button type="button" id="printCvBtn" class="btn btn-outline" style="width:100%;">
+          <span>Print / Save as 1-Page CV</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 2: PAZHERI JEWELS MINI-LOOKBOOK DRAWER
+       ======================================================================== -->
+  <div class="glass-backdrop" id="lookbookModal" role="dialog" aria-modal="true" aria-labelledby="lookbookTitle">
+    <div class="glass-sheet">
+      <div class="sheet-header">
+        <span class="badge">Pazheri Jewels &middot; Curated Preview</span>
+        <button type="button" class="icon-btn" data-close-modal="lookbookModal" aria-label="Close">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <h3 class="serif" id="lookbookTitle" style="font-size:1.8rem; margin:0 0 8px;">Curated Signature Pieces</h3>
+      <p style="font-size:0.9rem; line-height:1.65; color:var(--text-secondary); margin:0;">
+        Hand-selected everyday and occasion pieces presented directly via Instagram with personal consultation and transparent pricing.
+      </p>
+
+      <!-- Upload optional jewel-1.jpg, jewel-2.jpg, jewel-3.jpg into your repo to display real product photos automatically -->
+      <div class="lookbook-grid">
+        <div class="lookbook-tile">
+          <img src="jewel-1.jpg" alt="Signature Gold-Tone Piece" onerror="this.style.display='none';" />
+          <span class="lookbook-caption">Classic</span>
+          <span class="lookbook-sub">Everyday Edit</span>
+        </div>
+        <div class="lookbook-tile">
+          <img src="jewel-2.jpg" alt="Festive Statement Piece" onerror="this.style.display='none';" />
+          <span class="lookbook-caption">Festive</span>
+          <span class="lookbook-sub">Occasion Wear</span>
+        </div>
+        <div class="lookbook-tile">
+          <img src="jewel-3.jpg" alt="Minimal Curated Piece" onerror="this.style.display='none';" />
+          <span class="lookbook-caption">Minimal</span>
+          <span class="lookbook-sub">Modern Touch</span>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <a href="https://www.instagram.com/pazheri_jewels?knvt=emY4NnVuaHZ5OG84" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="flex:1;">
+          <span>Browse @pazheri_jewels</span>
+        </a>
+        <a href="https://wa.me/918111808059?text=Hello%20Savad%2C%20I%20saw%20Pazheri%20Jewels%20on%20your%20portfolio%20and%20would%20like%20to%20inquire." target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="flex:1;">
+          <span>WhatsApp Inquiry</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 3: GOLD INVESTMENT RESEARCH INSIGHTS DRAWER
+       ======================================================================== -->
+  <div class="glass-backdrop" id="researchModal" role="dialog" aria-modal="true" aria-labelledby="researchTitle">
+    <div class="glass-sheet">
+      <div class="sheet-header">
+        <span class="badge">Research Highlights</span>
+        <button type="button" class="icon-btn" data-close-modal="researchModal" aria-label="Close">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <h3 class="serif" id="researchTitle" style="font-size:1.68rem; margin:0 0 10px; line-height:1.22;">
+        Customer Preference Towards Gold as an Investment
+      </h3>
+      <p style="font-size:0.9rem; line-height:1.68; color:var(--text-secondary); margin:0;">
+        Primary survey study of 120 respondents evaluating investment motives, liquidity trust, and demographic patterns in gold preference using statistical testing.
+      </p>
+
+      <div class="stat-list" id="researchStats">
+        <div>
+          <div class="stat-row-top">
+            <span>Safety &amp; Inflation Hedge Priority</span>
+            <span style="color:var(--accent-gold);">High</span>
+          </div>
+          <div class="stat-track"><div class="stat-fill" data-width="86%"></div></div>
+        </div>
+        <div>
+          <div class="stat-row-top">
+            <span>Liquidity &amp; Emergency Value</span>
+            <span style="color:var(--accent-gold);">Strong</span>
+          </div>
+          <div class="stat-track"><div class="stat-fill" data-width="78%"></div></div>
+        </div>
+        <div>
+          <div class="stat-row-top">
+            <span>Physical Gold vs. Digital Gold Instruments</span>
+            <span style="color:var(--accent-gold);">Physical Led</span>
+          </div>
+          <div class="stat-track"><div class="stat-fill" data-width="72%"></div></div>
+        </div>
+      </div>
+
+      <p style="font-size:0.82rem; color:var(--text-muted); margin:16px 0 0;">
+        Methodology: Structured questionnaire (n = 120) paired with chi-square hypothesis testing across income and age brackets.
+      </p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite">
+    <span style="width:8px; height:8px; border-radius:50%; background:var(--accent-gold);"></span>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ========================================================================
+       VANILLA JAVASCRIPT
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. Copyright Year & Haptic Helper */
+      const yearSpan = document.getElementById('yearSpan');
+      if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+
+      function hapticTick() {
+        try {
+          if (navigator.vibrate) navigator.vibrate(8);
+        } catch (e) {}
+      }
+
+      /* 2. Toast Notification */
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toastText');
+      let toastTimer = null;
+
+      function showToast(message) {
+        toastText.textContent = message;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+      }
+
+      /* 3. Light / Dark Mode Toggle + Automatic Time-of-Day Default */
+      const root = document.documentElement;
+      const themeToggle = document.getElementById('themeToggle');
+      const sunIcon = document.getElementById('sunIcon');
+      const moonIcon = document.getElementById('moonIcon');
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+      function applyTheme(theme) {
+        if (theme === 'dark') {
+          root.setAttribute('data-theme', 'dark');
+          sunIcon.style.display = 'block';
+          moonIcon.style.display = 'none';
+          if (metaTheme) metaTheme.setAttribute('content', '#121110');
+        } else {
+          root.removeAttribute('data-theme');
+          sunIcon.style.display = 'none';
+          moonIcon.style.display = 'block';
+          if (metaTheme) metaTheme.setAttribute('content', '#FAF8F4');
+        }
+      }
+
+      let initialTheme = 'light';
+      try {
+        const savedTheme = localStorage.getItem('savad-portfolio-theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          initialTheme = savedTheme;
+        } else {
+          const hr = new Date().getHours();
+          initialTheme = (hr >= 18 || hr < 6) ? 'dark' : 'light';
+        }
+      } catch (e) {}
+      applyTheme(initialTheme);
+
+      themeToggle.addEventListener('click', () => {
+        hapticTick();
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        try { localStorage.setItem('savad-portfolio-theme', next); } catch (e) {}
+      });
+
+      /* 4. Malayalam Script Whisper Tap Toggle */
+      const heroNameWrap = document.getElementById('heroNameWrap');
+      if (heroNameWrap) {
+        heroNameWrap.addEventListener('click', () => {
+          heroNameWrap.classList.toggle('revealed');
+          hapticTick();
+        });
+      }
+
+      /* 5. Interactive Triad ("Where They Meet") */
+      const triadData = {
+        commerce: {
+          title: 'Financial Discipline & Commercial Rigor',
+          copy: 'Grounded in M.Com training and three years of real-world accounting at M/S Accounts—turning raw ledgers into structured, reliable financial clarity.'
+        },
+        law: {
+          title: 'Statutory Reasoning & Risk Clarity',
+          copy: 'LL.B. legal training focused on statutory interpretation, contractual obligations, and structured first-principles analysis for commercial decisions.'
+        },
+        venture: {
+          title: 'Brand Positioning & Customer Trust',
+          copy: 'Hands-on retail entrepreneurship as founder of Pazheri Jewels—combining curated sourcing, visual presentation, and dependable customer relationships.'
+        },
+        intersection: {
+          title: 'Where Commerce, Law & Venture Converge',
+          copy: 'Numbers tell you what happened, law defines the boundaries, and entrepreneurship turns both into lasting value—a single integrated lens for modern business.'
+        }
+      };
+
+      const triadTitle = document.getElementById('triadTitle');
+      const triadCopy = document.getElementById('triadCopy');
+      const triadTriggers = document.querySelectorAll('[data-triad]');
+
+      function selectTriad(key) {
+        const entry = triadData[key];
+        if (!entry) return;
+        triadTitle.textContent = entry.title;
+        triadCopy.textContent = entry.copy;
+
+        document.querySelectorAll('.triad-pills .pill-tab').forEach((btn) => {
+          btn.classList.toggle('active', btn.getAttribute('data-triad') === key);
+        });
+        document.querySelectorAll('.triad-ring').forEach((ring) => {
+          const rKey = ring.getAttribute('data-triad');
+          ring.classList.toggle('active', key === 'intersection' || rKey === key);
+        });
+      }
+
+      triadTriggers.forEach((el) => {
+        el.addEventListener('click', () => {
+          hapticTick();
+          selectTriad(el.getAttribute('data-triad'));
+        });
+      });
+
+      /* 6. Pazheri Card Ambient Gold Glint */
+      const pazheriCard = document.getElementById('pazheriCard');
+      if (pazheriCard) {
+        pazheriCard.addEventListener('pointermove', (e) => {
+          const rect = pazheriCard.getBoundingClientRect();
+          pazheriCard.style.setProperty('--gx', (((e.clientX - rect.left) / rect.width) * 100).toFixed(1) + '%');
+          pazheriCard.style.setProperty('--gy', (((e.clientY - rect.top) / rect.height) * 100).toFixed(1) + '%');
+        }, { passive: true });
+      }
+
+      /* 7. Floating Liquid Glass Dock, Thumb-Scrubbing & Tap Ripples */
+      const liquidNav = document.getElementById('liquidNav');
+      const liquidNavTrack = document.getElementById('liquidNavTrack');
+      const liquidIndicator = document.getElementById('liquidIndicator');
+      const navItems = Array.from(document.querySelectorAll('.liquid-nav-item'));
+      let isProgrammaticScroll = false;
+      let isScrubbing = false;
+      let scrubStartX = 0;
+      let lastScrubSection = null;
+
+      function positionLiquidIndicator(animate) {
+        const activeItem = liquidNavTrack.querySelector('.liquid-nav-item.active');
+        if (!activeItem) return;
+
+        if (!animate) liquidIndicator.classList.remove('is-ready');
+
+        liquidIndicator.style.width = activeItem.offsetWidth + 'px';
+        liquidIndicator.style.height = activeItem.offsetHeight + 'px';
+        liquidIndicator.style.transform = 'translate3d(' + activeItem.offsetLeft + 'px, ' + activeItem.offsetTop + 'px, 0)';
+
+        if (!animate) {
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => liquidIndicator.classList.add('is-ready'));
+          });
+        }
+      }
+
+      function setActiveNavBySection(sectionId, animate) {
+        let mappedId = sectionId;
+        if (sectionId === 'capabilities') mappedId = 'about';
+        if (sectionId === 'research') mappedId = 'work';
+
+        let changed = false;
+        navItems.forEach((item) => {
+          const isMatch = item.getAttribute('data-section') === mappedId;
+          if (item.classList.contains('active') !== isMatch) changed = true;
+          item.classList.toggle('active', isMatch);
+        });
+
+        if (changed || !liquidIndicator.classList.contains('is-ready')) {
+          positionLiquidIndicator(animate);
+        }
+      }
+
+      function updateSheen(clientX, clientY) {
+        const rect = liquidNav.getBoundingClientRect();
+        liquidNav.style.setProperty('--mx', (((clientX - rect.left) / rect.width) * 100).toFixed(1) + '%');
+        liquidNav.style.setProperty('--my', (((clientY - rect.top) / rect.height) * 100).toFixed(1) + '%');
+      }
+
+      liquidNav.addEventListener('pointerdown', (e) => {
+        scrubStartX = e.clientX;
+        isScrubbing = false;
+        lastScrubSection = null;
+        updateSheen(e.clientX, e.clientY);
+      }, { passive: true });
+
+      liquidNav.addEventListener('pointermove', (e) => {
+        updateSheen(e.clientX, e.clientY);
+        if (e.buttons === 0 && e.pointerType === 'mouse') return;
+
+        if (Math.abs(e.clientX - scrubStartX) > 14) {
+          isScrubbing = true;
+          liquidIndicator.classList.add('is-scrubbing');
+        }
+
+        if (isScrubbing) {
+          const hit = navItems.find((item) => {
+            const r = item.getBoundingClientRect();
+            return e.clientX >= r.left && e.clientX <= r.right;
+          });
+          if (hit) {
+            const secId = hit.getAttribute('data-section');
+            if (secId !== lastScrubSection) {
+              lastScrubSection = secId;
+              hapticTick();
+              setActiveNavBySection(secId, true);
+              const el = document.getElementById(secId);
+              if (el) {
+                const headerH = document.querySelector('.top-header').offsetHeight || 68;
+                window.scrollTo(0, Math.max(0, el.offsetTop - headerH + 2));
+              }
+            }
+          }
+        }
+      }, { passive: true });
+
+      window.addEventListener('pointerup', () => {
+        if (isScrubbing) {
+          isScrubbing = false;
+          liquidIndicator.classList.remove('is-scrubbing');
+          positionLiquidIndicator(true);
+        }
+      }, { passive: true });
+
+      navItems.forEach((item) => {
+        item.addEventListener('pointerdown', (e) => {
+          const rect = item.getBoundingClientRect();
+          const ripple = document.createElement('span');
+          ripple.className = 'water-ripple';
+          const size = Math.max(rect.width, rect.height) * 0.9;
+          ripple.style.width = size + 'px';
+          ripple.style.height = size + 'px';
+          ripple.style.left = (e.clientX - rect.left) + 'px';
+          ripple.style.top = (e.clientY - rect.top) + 'px';
+          item.appendChild(ripple);
+          setTimeout(() => ripple.remove(), 650);
+          hapticTick();
+        }, { passive: true });
+      });
+
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(() => positionLiquidIndicator(false)).observe(liquidNavTrack);
+      }
+      window.addEventListener('orientationchange', () => setTimeout(() => positionLiquidIndicator(false), 120));
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => positionLiquidIndicator(false));
+      }
+
+      /* 8. Smooth Scroll + Target Heading Highlight */
+      function triggerHeadingHighlight(sectionId) {
+        const headingWrap = document.getElementById('heading-' + sectionId);
+        if (!headingWrap) return;
+        headingWrap.classList.remove('arrived');
+        void headingWrap.offsetWidth;
+        headingWrap.classList.add('arrived');
+      }
+
+      function smoothScrollTo(targetEl, sectionId) {
+        const headerHeight = document.querySelector('.top-header').offsetHeight || 68;
+        const targetY = Math.max(0, targetEl.getBoundingClientRect().top + window.pageYOffset - headerHeight + 2);
+        const startY = window.pageYOffset;
+        const distance = targetY - startY;
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        setActiveNavBySection(sectionId, true);
+
+        if (reducedMotion || Math.abs(distance) < 4) {
+          window.scrollTo(0, targetY);
+          triggerHeadingHighlight(sectionId);
+          return;
+        }
+
+        isProgrammaticScroll = true;
+        const duration = Math.min(820, Math.max(420, Math.abs(distance) * 0.45));
+        let startTime = null;
+
+        function easeOutQuint(t) { return 1 - Math.pow(1 - t, 5); }
+
+        function step(timestamp) {
+          if (!startTime) startTime = timestamp;
+          const progress = Math.min((timestamp - startTime) / duration, 1);
+          window.scrollTo(0, startY + distance * easeOutQuint(progress));
+          if (progress < 1) {
+            requestAnimationFrame(step);
+          } else {
+            isProgrammaticScroll = false;
+            triggerHeadingHighlight(sectionId);
+          }
+        }
+        requestAnimationFrame(step);
+      }
+
+      document.querySelectorAll('.smooth-scroll').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const href = link.getAttribute('href');
+          if (!href || !href.startsWith('#')) return;
+          const sectionId = href.slice(1);
+          const targetEl = document.getElementById(sectionId);
+          if (!targetEl) return;
+          e.preventDefault();
+          smoothScrollTo(targetEl, sectionId);
+        });
+      });
+
+      /* 9. Scroll-Spy, Dynamic Chapter Pill & Portrait Parallax */
+      const readingProgress = document.getElementById('readingProgress');
+      const sections = Array.from(document.querySelectorAll('main > section[id]'));
+      const chapterPill = document.getElementById('chapterPill');
+      const chapterPillText = document.getElementById('chapterPillText');
+      const portraitCard = document.getElementById('portraitCard');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function updateScrollUI() {
+        const scrollTop = window.pageYOffset;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        readingProgress.style.width = pct + '%';
+
+        /* Subtle Portrait Parallax */
+        if (portraitCard && !reducedMotion && scrollTop < 700) {
+          portraitCard.style.transform = 'translate3d(0, ' + (scrollTop * 0.035).toFixed(1) + 'px, 0)';
+        }
+
+        if (isProgrammaticScroll) return;
+
+        const headerOffset = (document.querySelector('.top-header').offsetHeight || 68) + 120;
+        let activeSec = sections[0];
+
+        for (const sec of sections) {
+          if (scrollTop + headerOffset >= sec.offsetTop) activeSec = sec;
+        }
+        if (scrollTop + window.innerHeight >= document.documentElement.scrollHeight - 20) {
+          activeSec = sections[sections.length - 1];
+        }
+
+        setActiveNavBySection(activeSec.id, true);
+
+        /* Dynamic Chapter Top Pill */
+        if (chapterPill && chapterPillText) {
+          if (activeSec.id !== 'home' && scrollTop > 220) {
+            chapterPillText.textContent = activeSec.getAttribute('data-chapter') || '';
+            chapterPill.classList.add('visible');
+          } else {
+            chapterPill.classList.remove('visible');
+          }
+        }
+      }
+
+      window.addEventListener('scroll', updateScrollUI, { passive: true });
+      window.addEventListener('resize', () => {
+        updateScrollUI();
+        positionLiquidIndicator(false);
+      }, { passive: true });
+      updateScrollUI();
+      positionLiquidIndicator(false);
+
+      /* 10. Reveal Animations & Self-Drawing Sign-Off */
+      const revealEls = document.querySelectorAll('.reveal');
+      const signoffWrap = document.getElementById('signoffWrap');
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+        revealEls.forEach((el) => observer.observe(el));
+
+        if (signoffWrap) {
+          const signObs = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                signoffWrap.classList.add('drawn');
+                signObs.unobserve(signoffWrap);
+              }
+            });
+          }, { threshold: 0.3 });
+          signObs.observe(signoffWrap);
+        }
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+        if (signoffWrap) signoffWrap.classList.add('drawn');
+      }
+
+      /* 11. Frosted Glass Modals (Manual Trigger Only — No Hash Routing) */
+      function openModal(id) {
+        const modal = document.getElementById(id);
+        if (!modal) return;
+        hapticTick();
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+
+        if (id === 'researchModal') {
+          setTimeout(() => {
+            document.querySelectorAll('#researchStats .stat-fill').forEach((bar) => {
+              bar.style.width = bar.getAttribute('data-width');
+            });
+          }, 140);
+        }
+      }
+
+      function closeModal(id) {
+        const modal = document.getElementById(id);
+        if (!modal) return;
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      document.getElementById('openCardBtn').addEventListener('click', () => openModal('cardModal'));
+      document.getElementById('openLookbookBtn').addEventListener('click', () => openModal('lookbookModal'));
+      document.getElementById('openResearchBtn').addEventListener('click', () => openModal('researchModal'));
+
+      document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => closeModal(btn.getAttribute('data-close-modal')));
+      });
+
+      document.querySelectorAll('.glass-backdrop').forEach((backdrop) => {
+        backdrop.addEventListener('click', (e) => {
+          if (e.target === backdrop) closeModal(backdrop.id);
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document.querySelectorAll('.glass-backdrop.open').forEach((m) => closeModal(m.id));
+        }
+      });
+
+      /* Save Contact (.vcf) & Print-to-CV */
+      document.getElementById('downloadVcfBtn').addEventListener('click', () => {
+        hapticTick();
+        const vcf = [
+          'BEGIN:VCARD',
+          'VERSION:3.0',
+          'N:Sarvardeen;Savad;;;',
+          'FN:Savad Sarvardeen',
+          'ORG:Pazheri Jewels',
+          'TITLE:Accountant, LL.B. Student & Entrepreneur',
+          'TEL;TYPE=CELL:+918111808059',
+          'EMAIL;TYPE=INTERNET:savadsarvardeen@gmail.com',
+          'URL:https://savadsarvardeen.github.io',
+          'END:VCARD'
+        ].join('\r\n');
+
+        const blob = new Blob([vcf], { type: 'text/vcard;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Savad_Sarvardeen.vcf';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('Contact card (.vcf) downloaded');
+      });
+
+      document.getElementById('printCvBtn').addEventListener('click', () => {
+        closeModal('cardModal');
+        setTimeout(() => window.print(), 220);
+      });
+
+      /* 12. Live IST Clock */
+      const istClock = document.getElementById('istClock');
+      function updateIST() {
+        if (!istClock) return;
+        try {
+          const formatted = new Intl.DateTimeFormat('en-IN', {
+            timeZone: 'Asia/Kolkata',
+            hour: '2-digit',
+            minute: '2-digit',
+            hour12: true
+          }).format(new Date());
+          istClock.textContent = formatted + ' IST';
+        } catch (e) {
+          istClock.textContent = 'IST';
+        }
+      }
+      updateIST();
+      setInterval(updateIST, 30000);
+
+      /* 13. Context-Aware Inquiry Pills + Direct Form Submission */
+      const inquiryPills = document.querySelectorAll('#inquiryPills .pill-tab');
+      const formSubject = document.getElementById('formSubject');
+      const quickWhatsappBtn = document.getElementById('quickWhatsappBtn');
+
+      inquiryPills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          hapticTick();
+          inquiryPills.forEach((p) => p.classList.remove('active'));
+          pill.classList.add('active');
+          const topic = pill.getAttribute('data-topic');
+          formSubject.value = 'Portfolio: ' + topic;
+          const waText = encodeURIComponent('Hello Savad, I am reaching out regarding: ' + topic + '.');
+          quickWhatsappBtn.href = 'https://wa.me/918111808059?text=' + waText;
+        });
+      });
+
+      const contactForm = document.getElementById('contactForm');
+      const formSubmitBtn = document.getElementById('formSubmitBtn');
+
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('senderName').value.trim();
+        const contact = document.getElementById('senderContact').value.trim();
+        const message = document.getElementById('senderMessage').value.trim();
+        const key = document.getElementById('web3formsKey').value.trim();
+
+        if (!name || !contact || !message) {
+          showToast('Please fill in your name, contact, and message');
+          return;
+        }
+
+        /* Mailto fallback if Web3Forms key has not been pasted yet */
+        if (!key || key === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+          const subject = encodeURIComponent(formSubject.value);
+          const body = encodeURIComponent('Name: ' + name + '\nContact: ' + contact + '\n\n' + message);
+          window.location.href = 'mailto:savadsarvardeen@gmail.com?subject=' + subject + '&body=' + body;
+          showToast('Opening your email app with message pre-filled');
+          return;
+        }
+
+        formSubmitBtn.disabled = true;
+        formSubmitBtn.textContent = 'Sending...';
+
+        try {
+          const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+              access_key: key,
+              subject: formSubject.value,
+              name: name,
+              contact: contact,
+              message: message
+            })
+          });
+          const data = await res.json();
+          if (data.success) {
+            contactForm.reset();
+            showToast('Message sent directly to Savad');
+          } else {
+            showToast('Could not send right now — please try WhatsApp or Email');
+          }
+        } catch (err) {
+          showToast('Network error — please try WhatsApp or Email');
+        } finally {
+          formSubmitBtn.disabled = false;
+          formSubmitBtn.innerHTML = '<span>Send Direct Message</span>';
+        }
+      });
+
+      /* 14. One-Click Copy Email */
+      document.getElementById('copyEmailBtn').addEventListener('click', () => {
+        hapticTick();
+        const email = 'savadsarvardeen@gmail.com';
+        let copied = false;
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = email;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          copied = document.execCommand('copy');
+          document.body.removeChild(ta);
+        } catch (e) {}
+
+        if (!copied && navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).catch(() => {});
+        }
+        showToast('Email copied to clipboard');
+      });
+    })();
+  </script>
+</body>
+</html>
