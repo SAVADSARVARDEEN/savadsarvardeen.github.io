@@ -6,7 +6,7 @@
   <title>Savad Sarvardeen — Accountant, LL.B. Student &amp; Entrepreneur</title>
   <meta name="description" content="Personal portfolio of Savad Sarvardeen — Accountant, LL.B. student, and Founder of Pazheri Jewels." />
 
-  <!-- Highest-Priority Preload for Hero Portrait -->
+  <!-- Highest-Priority Preload for Hero Portrait (Loads First Before Everything Else) -->
   <link rel="preload" as="image" href="profile.png" fetchpriority="high" />
 
   <!-- Custom Gold SS SVG Favicon -->
@@ -111,7 +111,7 @@
     }
 
     /* ==========================================================================
-       2. RESET & BASE TYPOGRAPHY (GPU-LIGHT, ZERO FULLSCREEN NOISE REPAINTS)
+       2. RESET & BASE TYPOGRAPHY
        ========================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -738,7 +738,7 @@
     }
 
     /* ==========================================================================
-       6. HERO PORTRAIT — FAST GPU AURA, SHIMMER PLACEHOLDER & SMOOTH FADE-IN
+       6. HERO PORTRAIT — FAST PRIORITY LOAD, SHIMMER & SMOOTH FADE-IN
        ========================================================================== */
     .hero-grid {
       display: grid;
@@ -761,7 +761,6 @@
       position: relative;
     }
 
-    /* Pure CSS soft radial aura (zero expensive GPU blur filter) */
     .portrait-wrap::before {
       content: '';
       position: absolute;
@@ -799,7 +798,6 @@
       border: 1px solid var(--border-taupe);
     }
 
-    /* Lightweight loading shimmer until profile.png paints */
     .portrait-frame::before {
       content: '';
       position: absolute;
@@ -831,7 +829,7 @@
       object-position: center 20%;
       display: block;
       opacity: 0;
-      transition: opacity 0.42s ease;
+      transition: opacity 0.38s ease;
     }
 
     .portrait-img.is-loaded {
@@ -931,12 +929,12 @@
     }
 
     .pill-tab {
-      padding: 7px 14px;
+      padding: 8px 15px;
       border-radius: 999px;
       border: 1px solid var(--border-taupe);
       background: var(--bg-subtle);
       color: var(--text-secondary);
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       font-weight: 600;
       transition: all 0.25s var(--ease-luxury);
     }
@@ -952,7 +950,7 @@
     [data-theme="dark"] .pill-tab.active { color: #121110; }
 
     /* ==========================================================================
-       8. GRIDS, TIMELINE, HONORS, CONTACT & IN-PAGE FORM
+       8. GRIDS, TIMELINE, HONORS, QUICK WHATSAPP & NO-LOGIN CONTACT FORM
        ========================================================================== */
     .grid-2 { display: grid; grid-template-columns: 1fr; gap: 20px; }
     .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
@@ -1073,6 +1071,34 @@
       100% { box-shadow: 0 0 0 0 rgba(168, 132, 66, 0); }
     }
 
+    /* Quick WhatsApp Topic Selector Card */
+    .quick-wa-card {
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .wa-preview-box {
+      padding: 13px 16px;
+      border-radius: 14px;
+      background: var(--bg-primary);
+      border: 1px dashed var(--border-strong);
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .wa-preview-label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 4px;
+    }
+
     .contact-layout {
       display: grid;
       grid-template-columns: 1fr;
@@ -1081,7 +1107,7 @@
     }
 
     @media (min-width: 860px) {
-      .contact-layout { grid-template-columns: 1.08fr 0.92fr; }
+      .contact-layout { grid-template-columns: 1.04fr 0.96fr; }
     }
 
     .contact-grid {
@@ -1165,6 +1191,20 @@
       resize: vertical;
     }
 
+    .form-status {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      line-height: 1.5;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .form-status.show { display: block; }
+
     .signoff-wrap {
       display: flex;
       flex-direction: column;
@@ -1221,7 +1261,7 @@
     .back-to-top:hover { background: var(--accent-gold-soft); transform: translateY(-1px); }
 
     /* ==========================================================================
-       9. FROSTED GLASS DRAWERS / MODALS (ON-DEMAND QR & 4-PHOTO JEWELS GALLERY)
+       9. FROSTED GLASS DRAWERS / MODALS (QR CARD & 4-PHOTO JEWELS GALLERY)
        ========================================================================== */
     .glass-backdrop {
       position: fixed;
@@ -1348,7 +1388,7 @@
       object-fit: cover;
       opacity: 0;
       z-index: 3;
-      transition: opacity 0.35s ease, transform 0.35s var(--ease-luxury);
+      transition: opacity 0.32s ease, transform 0.35s var(--ease-luxury);
     }
 
     .lookbook-tile img.is-loaded {
@@ -1454,6 +1494,7 @@
       .btn-row,
       .triad-card,
       .ist-whisper,
+      .quick-wa-card,
       .contact-form-card,
       .signoff-wrap,
       .back-to-top {
@@ -1560,7 +1601,7 @@
             </div>
           </div>
 
-          <!-- High-Priority Hero Portrait -->
+          <!-- High-Priority Hero Portrait (Loads First, Then Preloads Jewels Quietly) -->
           <div class="portrait-wrap reveal is-visible">
             <div class="portrait-card" id="portraitCard">
               <div class="portrait-frame" id="portraitFrame">
@@ -1865,7 +1906,7 @@
       </div>
     </section>
 
-    <!-- CONTACT SECTION WITH QUICK INQUIRY PILLS, IST CLOCK & DIRECT FORM -->
+    <!-- CONTACT SECTION: QUICK WHATSAPP TOPIC CHAT + NORMAL CALL + NO-LOGIN DIRECT EMAIL -->
     <section id="contact" class="section" data-chapter="06 · Connect">
       <div class="container">
         <div class="reveal" style="margin-bottom:28px;">
@@ -1874,7 +1915,7 @@
             <h2 class="section-title">Get in Touch</h2>
           </div>
           <p class="lead-copy" style="margin-top:8px;">
-            Reach out directly for accounting inquiries, legal collaborations, or Pazheri Jewels.
+            Choose your topic for an instant pre-filled WhatsApp chat, call directly, or send a message straight from this page—no email login required.
           </p>
 
           <div class="ist-whisper">
@@ -1883,24 +1924,66 @@
           </div>
         </div>
 
+        <!-- RESTORED: Quick Topic-Based WhatsApp Chat Selector -->
+        <div class="card quick-wa-card reveal">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+            <div>
+              <span class="badge" style="margin-bottom:6px;">Instant WhatsApp Chat</span>
+              <h3 class="serif" style="font-size:1.55rem; margin:0;">What would you like to connect about?</h3>
+            </div>
+            <div class="triad-pills" style="margin-bottom:0;" id="inquiryPills" role="tablist" aria-label="Select contact topic">
+              <button type="button" class="pill-tab active" data-topic-key="accounts">Accounts</button>
+              <button type="button" class="pill-tab" data-topic-key="law">Law</button>
+              <button type="button" class="pill-tab" data-topic-key="business">Business &amp; Jewels</button>
+            </div>
+          </div>
+
+          <div class="wa-preview-box" aria-live="polite">
+            <span class="wa-preview-label">Automated Message Preview</span>
+            <span id="waPreviewText">&ldquo;Hello Savad, I would like to connect regarding an Accounting inquiry.&rdquo;</span>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+            <a
+              id="quickWhatsappBtn"
+              href="https://wa.me/918111808059?text=Hello%20Savad%2C%20I%20would%20like%20to%20connect%20regarding%20an%20Accounting%20inquiry."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold"
+            >
+              <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/>
+              </svg>
+              <span id="quickWhatsappLabel">Chat on WhatsApp (Accounts)</span>
+            </a>
+            <button type="button" id="focusDirectFormBtn" class="btn btn-outline">
+              <span>Or Send Direct Email Below</span>
+            </button>
+          </div>
+        </div>
+
         <div class="contact-layout reveal">
+          <!-- Direct Contact Cards (Phone Call cleanly separated from WhatsApp) -->
           <div class="contact-grid">
             <div class="contact-card">
               <div>
-                <div class="contact-label">Email</div>
-                <a href="mailto:savadsarvardeen@gmail.com" class="contact-value">savadsarvardeen@gmail.com</a>
+                <div class="contact-label">Phone (Normal Call)</div>
+                <a href="tel:+918111808059" rel="external" class="contact-value">+91 8111808059</a>
               </div>
-              <button type="button" id="copyEmailBtn" class="btn btn-outline btn-sm">Copy Email</button>
+              <div style="display:flex; gap:8px;">
+                <a href="tel:+918111808059" rel="external" class="btn btn-primary btn-sm">Call</a>
+                <button type="button" id="copyPhoneBtn" class="btn btn-outline btn-sm">Copy</button>
+              </div>
             </div>
 
             <div class="contact-card">
               <div>
-                <div class="contact-label">Phone &amp; WhatsApp</div>
-                <a href="tel:+918111808059" class="contact-value">+91 8111808059</a>
+                <div class="contact-label">Email</div>
+                <span class="contact-value">savadsarvardeen@gmail.com</span>
               </div>
               <div style="display:flex; gap:8px;">
-                <a href="tel:+918111808059" class="btn btn-outline btn-sm">Call</a>
-                <a id="quickWhatsappBtn" href="https://wa.me/918111808059?text=Hello%20Savad%2C%20I%20would%20like%20to%20discuss%20an%20accounting%20inquiry." target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">WhatsApp</a>
+                <button type="button" id="copyEmailBtn" class="btn btn-outline btn-sm">Copy</button>
+                <button type="button" id="jumpToFormBtn" class="btn btn-gold btn-sm">Message</button>
               </div>
             </div>
 
@@ -1929,21 +2012,19 @@
             </a>
           </div>
 
-          <div class="card contact-form-card">
-            <div style="margin-bottom:16px;">
-              <div class="contact-label" style="margin-bottom:8px;">Select Inquiry Topic</div>
-              <div class="triad-pills" style="margin-bottom:0;" id="inquiryPills">
-                <button type="button" class="pill-tab active" data-topic="Accounting Inquiry">Accounting</button>
-                <button type="button" class="pill-tab" data-topic="Legal Collaboration">Legal</button>
-                <button type="button" class="pill-tab" data-topic="Pazheri Jewels Inquiry">Pazheri Jewels</button>
+          <!-- Direct In-Page Email Form (No Apple Mail / Email Login Required!) -->
+          <div class="card contact-form-card" id="directFormCard">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:14px;">
+              <div>
+                <span class="badge">Direct Email &middot; No Login Needed</span>
+                <h3 class="serif" style="font-size:1.45rem; margin:6px 0 0;">Send a Message Directly</h3>
               </div>
+              <span class="badge badge-muted" id="formTopicBadge">Topic: Accounts</span>
             </div>
 
             <form id="contactForm" novalidate>
-              <!-- Optional: paste your free key from https://web3forms.com below for instant Gmail delivery -->
-              <input type="hidden" name="access_key" id="web3formsKey" value="YOUR_WEB3FORMS_ACCESS_KEY" />
-              <input type="hidden" name="subject" id="formSubject" value="Portfolio: Accounting Inquiry" />
-              <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+              <input type="hidden" id="formTopicInput" name="topic" value="Accounts" />
+              <input type="text" name="_honey" style="display:none;" tabindex="-1" autocomplete="off" />
 
               <div class="form-field">
                 <label class="form-label" for="senderName">Your Name</label>
@@ -1951,18 +2032,20 @@
               </div>
 
               <div class="form-field">
-                <label class="form-label" for="senderContact">Email or Phone</label>
+                <label class="form-label" for="senderContact">Your Email or Phone</label>
                 <input class="form-input" type="text" id="senderContact" name="contact" placeholder="you@example.com or +91..." required />
               </div>
 
               <div class="form-field">
                 <label class="form-label" for="senderMessage">Message</label>
-                <textarea class="form-textarea" id="senderMessage" name="message" placeholder="Briefly describe how I can help..." required></textarea>
+                <textarea class="form-textarea" id="senderMessage" name="message" placeholder="Write your message here..." required></textarea>
               </div>
 
               <button type="submit" id="formSubmitBtn" class="btn btn-primary" style="width:100%;">
-                <span>Send Direct Message</span>
+                <span>Send Message Directly</span>
               </button>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
             </form>
           </div>
         </div>
@@ -2023,7 +2106,7 @@
   </nav>
 
   <!-- ========================================================================
-       MODAL 1: DIGITAL VISITING CARD (QR LOADS ON DEMAND ONLY)
+       MODAL 1: DIGITAL VISITING CARD (PRELOADED RIGHT AFTER PROFILE PHOTO)
        ======================================================================== -->
   <div class="glass-backdrop" id="cardModal" role="dialog" aria-modal="true" aria-labelledby="cardModalTitle">
     <div class="glass-sheet" style="max-width:410px; text-align:center;">
@@ -2061,7 +2144,7 @@
   </div>
 
   <!-- ========================================================================
-       MODAL 2: PAZHERI JEWELS 4-PHOTO GALLERY (0 BYTES UNTIL TAPPED)
+       MODAL 2: PAZHERI JEWELS 4-PHOTO GALLERY (PRELOADS RIGHT AFTER PROFILE)
        ======================================================================== -->
   <div class="glass-backdrop" id="lookbookModal" role="dialog" aria-modal="true" aria-labelledby="lookbookTitle">
     <div class="glass-sheet">
@@ -2077,7 +2160,7 @@
         Hand-selected everyday and occasion pieces presented directly via Instagram with personal consultation and transparent pricing.
       </p>
 
-      <!-- Zero initial network requests: jewel-1.jpg to jewel-4.jpg only download when this modal opens -->
+      <!-- Automatically preloaded in the background immediately after profile.png finishes -->
       <div class="lookbook-grid">
         <div class="lookbook-tile">
           <img data-src="jewel-1.jpg" alt="Pazheri Jewels Piece 1" decoding="async" />
@@ -2125,7 +2208,7 @@
     (function () {
       'use strict';
 
-      /* 1. Copyright Year & Haptic Helper */
+      /* 1. Copyright Year, Haptic & Clipboard Helpers */
       const yearSpan = document.getElementById('yearSpan');
       if (yearSpan) yearSpan.textContent = new Date().getFullYear();
 
@@ -2135,7 +2218,70 @@
         } catch (e) {}
       }
 
-      /* 2. Priority Portrait Smooth Paint & Fallback */
+      function copyText(text, successMsg) {
+        let copied = false;
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          copied = document.execCommand('copy');
+          document.body.removeChild(ta);
+        } catch (e) {}
+
+        if (!copied && navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(() => {});
+        }
+        showToast(successMsg);
+      }
+
+      /* 2. Staged Priority Loading: Profile Photo FIRST -> Jewels & QR Immediately Next */
+      function loadModalImages(modal) {
+        if (!modal) return;
+        modal.querySelectorAll('img[data-src]').forEach((img) => {
+          const src = img.getAttribute('data-src');
+          if (!src) return;
+          img.removeAttribute('data-src');
+
+          const tile = img.closest('.lookbook-tile');
+          if (tile) tile.classList.add('is-loading');
+
+          img.addEventListener('load', () => {
+            img.classList.add('is-loaded');
+            if (tile) tile.classList.remove('is-loading');
+          }, { once: true });
+
+          img.addEventListener('error', () => {
+            img.style.display = 'none';
+            if (tile) tile.classList.remove('is-loading');
+            const qrFallback = modal.querySelector('.qr-fallback');
+            if (qrFallback && img.closest('.qr-box')) {
+              qrFallback.style.display = 'flex';
+            }
+          }, { once: true });
+
+          img.src = src;
+        });
+      }
+
+      let secondaryPreloaded = false;
+      function preloadSecondaryMedia() {
+        if (secondaryPreloaded) return;
+        secondaryPreloaded = true;
+        const kickOff = () => {
+          loadModalImages(document.getElementById('lookbookModal'));
+          loadModalImages(document.getElementById('cardModal'));
+        };
+        if ('requestIdleCallback' in window) {
+          requestIdleCallback(kickOff, { timeout: 900 });
+        } else {
+          setTimeout(kickOff, 140);
+        }
+      }
+
       const portraitImg = document.getElementById('portraitImg');
       const portraitFrame = document.getElementById('portraitFrame');
       const portraitFallback = document.getElementById('portraitFallback');
@@ -2144,11 +2290,14 @@
         const showPortrait = () => {
           portraitImg.classList.add('is-loaded');
           portraitFrame.classList.add('loaded');
+          /* Profile is visible — now quietly preload the 4 jewelry photos so Lookbook opens instantly */
+          preloadSecondaryMedia();
         };
         const showFallback = () => {
           portraitImg.style.display = 'none';
           if (portraitFallback) portraitFallback.style.display = 'flex';
           portraitFrame.classList.add('loaded');
+          preloadSecondaryMedia();
         };
 
         if (portraitImg.complete) {
@@ -2157,6 +2306,8 @@
         } else {
           portraitImg.addEventListener('load', showPortrait, { once: true });
           portraitImg.addEventListener('error', showFallback, { once: true });
+          /* Safety timer: start preloading jewels even if profile is on very slow network */
+          setTimeout(preloadSecondaryMedia, 2000);
         }
       }
 
@@ -2251,7 +2402,7 @@
         triadTitle.textContent = entry.title;
         triadCopy.textContent = entry.copy;
 
-        document.querySelectorAll('.triad-pills .pill-tab').forEach((btn) => {
+        document.querySelectorAll('.triad-pills .pill-tab[data-triad]').forEach((btn) => {
           btn.classList.toggle('active', btn.getAttribute('data-triad') === key);
         });
         document.querySelectorAll('.triad-ring').forEach((ring) => {
@@ -2545,31 +2696,7 @@
         if (signoffWrap) signoffWrap.classList.add('drawn');
       }
 
-      /* 12. Frosted Glass Modals with Strictly On-Demand Image Loading */
-      function loadModalImages(modal) {
-        modal.querySelectorAll('img[data-src]').forEach((img) => {
-          const tile = img.closest('.lookbook-tile');
-          if (tile) tile.classList.add('is-loading');
-
-          img.addEventListener('load', () => {
-            img.classList.add('is-loaded');
-            if (tile) tile.classList.remove('is-loading');
-          }, { once: true });
-
-          img.addEventListener('error', () => {
-            img.style.display = 'none';
-            if (tile) tile.classList.remove('is-loading');
-            const qrFallback = modal.querySelector('.qr-fallback');
-            if (qrFallback && img.closest('.qr-box')) {
-              qrFallback.style.display = 'flex';
-            }
-          }, { once: true });
-
-          img.src = img.getAttribute('data-src');
-          img.removeAttribute('data-src');
-        });
-      }
-
+      /* 12. Frosted Glass Modals */
       function openModal(id) {
         const modal = document.getElementById(id);
         if (!modal) return;
@@ -2657,43 +2784,87 @@
       updateIST();
       setInterval(updateIST, 30000);
 
-      /* 14. Context-Aware Inquiry Pills + Direct Form Submission */
+      /* 14. Topic Selector (Accounts / Law / Business) -> Live Automated WhatsApp Message + Form Sync */
+      const inquiryTopics = {
+        accounts: {
+          label: 'Accounts',
+          subject: 'Portfolio Inquiry: Accounts & Finance',
+          waMessage: 'Hello Savad, I would like to connect regarding an Accounting inquiry.'
+        },
+        law: {
+          label: 'Law',
+          subject: 'Portfolio Inquiry: Legal Collaboration',
+          waMessage: 'Hello Savad, I would like to connect regarding a Legal collaboration or inquiry.'
+        },
+        business: {
+          label: 'Business & Jewels',
+          subject: 'Portfolio Inquiry: Business & Pazheri Jewels',
+          waMessage: 'Hello Savad, I would like to connect regarding Business / Pazheri Jewels.'
+        }
+      };
+
       const inquiryPills = document.querySelectorAll('#inquiryPills .pill-tab');
-      const formSubject = document.getElementById('formSubject');
+      const waPreviewText = document.getElementById('waPreviewText');
       const quickWhatsappBtn = document.getElementById('quickWhatsappBtn');
+      const quickWhatsappLabel = document.getElementById('quickWhatsappLabel');
+      const formTopicBadge = document.getElementById('formTopicBadge');
+      const formTopicInput = document.getElementById('formTopicInput');
+      let currentTopicKey = 'accounts';
+
+      function selectInquiryTopic(key) {
+        const cfg = inquiryTopics[key];
+        if (!cfg) return;
+        currentTopicKey = key;
+
+        inquiryPills.forEach((p) => {
+          p.classList.toggle('active', p.getAttribute('data-topic-key') === key);
+        });
+
+        waPreviewText.textContent = '\u201C' + cfg.waMessage + '\u201D';
+        quickWhatsappBtn.href = 'https://wa.me/918111808059?text=' + encodeURIComponent(cfg.waMessage);
+        quickWhatsappLabel.textContent = 'Chat on WhatsApp (' + cfg.label + ')';
+        formTopicBadge.textContent = 'Topic: ' + cfg.label;
+        formTopicInput.value = cfg.label;
+      }
 
       inquiryPills.forEach((pill) => {
         pill.addEventListener('click', () => {
           hapticTick();
-          inquiryPills.forEach((p) => p.classList.remove('active'));
-          pill.classList.add('active');
-          const topic = pill.getAttribute('data-topic');
-          formSubject.value = 'Portfolio: ' + topic;
-          const waText = encodeURIComponent('Hello Savad, I am reaching out regarding: ' + topic + '.');
-          quickWhatsappBtn.href = 'https://wa.me/918111808059?text=' + waText;
+          selectInquiryTopic(pill.getAttribute('data-topic-key'));
         });
       });
 
+      function focusDirectForm() {
+        const card = document.getElementById('directFormCard');
+        const nameInput = document.getElementById('senderName');
+        if (card) {
+          const headerHeight = document.querySelector('.top-header').offsetHeight || 68;
+          const y = Math.max(0, card.getBoundingClientRect().top + window.pageYOffset - headerHeight - 12);
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+        if (nameInput) setTimeout(() => nameInput.focus(), 420);
+      }
+
+      document.getElementById('focusDirectFormBtn').addEventListener('click', focusDirectForm);
+      document.getElementById('jumpToFormBtn').addEventListener('click', focusDirectForm);
+
+      /* 15. No-Login Direct Email Form (FormSubmit AJAX — Works on iPhone Without Mail App Login) */
       const contactForm = document.getElementById('contactForm');
       const formSubmitBtn = document.getElementById('formSubmitBtn');
+      const formStatus = document.getElementById('formStatus');
 
       contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         const name = document.getElementById('senderName').value.trim();
         const contact = document.getElementById('senderContact').value.trim();
         const message = document.getElementById('senderMessage').value.trim();
-        const key = document.getElementById('web3formsKey').value.trim();
+        const topicCfg = inquiryTopics[currentTopicKey] || inquiryTopics.accounts;
+
+        formStatus.classList.remove('show');
+        formStatus.innerHTML = '';
 
         if (!name || !contact || !message) {
           showToast('Please fill in your name, contact, and message');
-          return;
-        }
-
-        if (!key || key === 'YOUR_WEB3FORMS_ACCESS_KEY') {
-          const subject = encodeURIComponent(formSubject.value);
-          const body = encodeURIComponent('Name: ' + name + '\nContact: ' + contact + '\n\n' + message);
-          window.location.href = 'mailto:savadsarvardeen@gmail.com?subject=' + subject + '&body=' + body;
-          showToast('Opening your email app with message pre-filled');
           return;
         }
 
@@ -2701,53 +2872,58 @@
         formSubmitBtn.textContent = 'Sending...';
 
         try {
-          const res = await fetch('https://api.web3forms.com/submit', {
+          const res = await fetch('https://formsubmit.co/ajax/savadsarvardeen@gmail.com', {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
             body: JSON.stringify({
-              access_key: key,
-              subject: formSubject.value,
               name: name,
               contact: contact,
-              message: message
+              topic: topicCfg.label,
+              message: message,
+              _subject: topicCfg.subject,
+              _template: 'table',
+              _captcha: 'false'
             })
           });
+
           const data = await res.json();
-          if (data.success) {
+          if (res.ok && (data.success === 'true' || data.success === true)) {
             contactForm.reset();
             showToast('Message sent directly to Savad');
+            formStatus.textContent = 'Thank you, ' + name + '. Your message has been sent straight to Savad\'s inbox.';
+            formStatus.classList.add('show');
           } else {
-            showToast('Could not send right now — please try WhatsApp or Email');
+            throw new Error('Submission not accepted');
           }
         } catch (err) {
-          showToast('Network error — please try WhatsApp or Email');
+          /* Never force Apple Mail login on error — offer 1-tap WhatsApp with typed message */
+          const waFallbackText = encodeURIComponent(
+            'Hello Savad (' + topicCfg.label + ')\nName: ' + name + '\nContact: ' + contact + '\nMessage: ' + message
+          );
+          const waUrl = 'https://wa.me/918111808059?text=' + waFallbackText;
+          formStatus.innerHTML =
+            'Direct email is temporarily unavailable on this connection. ' +
+            '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-gold); font-weight:700; text-decoration:underline;">Send this exact message on WhatsApp instead &rarr;</a>';
+          formStatus.classList.add('show');
+          showToast('Tap the WhatsApp link below to send instantly');
         } finally {
           formSubmitBtn.disabled = false;
-          formSubmitBtn.innerHTML = '<span>Send Direct Message</span>';
+          formSubmitBtn.innerHTML = '<span>Send Message Directly</span>';
         }
       });
 
-      /* 15. One-Click Copy Email */
+      /* 16. One-Click Copy Buttons (Email & Phone) */
       document.getElementById('copyEmailBtn').addEventListener('click', () => {
         hapticTick();
-        const email = 'savadsarvardeen@gmail.com';
-        let copied = false;
-        try {
-          const ta = document.createElement('textarea');
-          ta.value = email;
-          ta.setAttribute('readonly', '');
-          ta.style.position = 'fixed';
-          ta.style.opacity = '0';
-          document.body.appendChild(ta);
-          ta.select();
-          copied = document.execCommand('copy');
-          document.body.removeChild(ta);
-        } catch (e) {}
+        copyText('savadsarvardeen@gmail.com', 'Email copied to clipboard');
+      });
 
-        if (!copied && navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(email).catch(() => {});
-        }
-        showToast('Email copied to clipboard');
+      document.getElementById('copyPhoneBtn').addEventListener('click', () => {
+        hapticTick();
+        copyText('+918111808059', 'Phone number copied');
       });
     })();
   </script>
